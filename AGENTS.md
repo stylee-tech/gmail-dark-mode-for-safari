@@ -98,9 +98,10 @@
   `SECURITY.md`.
 - Do not add dependencies, remote code, telemetry, or broad host permissions for
   this personal extension without documenting the reason.
-- For the owner’s private maintenance workflow, commit completed changes directly to `main` in this repo, then push to
-  `origin/main` right away. Do not create branches or pull requests unless
-  explicitly requested.
+- Use the owner’s direct-to-`main` workflow for authorized private maintenance.
+  A push affecting `site/` or the Pages workflow triggers its deployment.
+  Check the [support deployment procedure](docs/support-deployment.md) before
+  publishing those changes. Create branches or pull requests only when requested.
 
 Documentation-only edits require link/path review and `git diff --check`; they
 do not require syncing unchanged resources, launching Safari, or building Xcode.
@@ -124,8 +125,7 @@ do not require syncing unchanged resources, launching Safari, or building Xcode.
 ## Public-source preparation
 
 Follow `docs/open-source-readiness.md` before publication or organization moves.
-Never publish local tool refs with `git push --mirror`. Keep old support URLs
-working for existing binaries until a verified migration is complete. Publication,
+Never publish local tool refs with `git push --mirror`. Publication,
 history replacement, repository transfer, and App Store release are separate actions.
 External contributors should propose pull requests rather than push to the owner’s
 main branch. Do not store machine-specific paths or credentials in this guide.
